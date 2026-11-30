@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import joblib
@@ -7,7 +6,7 @@ import numpy as np
 # Set up the page
 st.set_page_config(page_title="Crop Yield Forecaster", layout="centered")
 st.title("🌱 Crop Yield Forecaster")
-st.write("**Group G3** - Brayson, Simon, Jacob, Austin, Agnes")
+st.write("**Developed By :** Simiyu Lawrence")
 st.write("Dataset: Crop Yield Prediction Dataset (FAO)")
 
 # Load the model
@@ -30,11 +29,13 @@ pesticides = st.number_input("Pesticides Used (tonnes)", min_value=0.0, value=10
 
 if st.button("Predict Yield"):
     # Create a dataframe with the exact same structure as the training data
-    # For simplicity in this demo, we are inputting 0 for all other features
+    # We manually define the columns the Ridge model expects
+    cols = ['Year', 'rain_mm', 'pesticides_t', 'avg_temp', 'Area_encoded', 
+            'Item_Maize', 'Item_Plantains and others', 'Item_Potatoes', 
+            'Item_Rice, paddy', 'Item_Sorghum', 'Item_Soybeans', 
+            'Item_Sweet potatoes', 'Item_Wheat', 'Item_Yams', 'years_since_1990']
     
-    # Create a dummy input based on the model's expected features
-    # (We just put 0s for all the one-hot encoded columns we don't have widgets for)
-    input_data = pd.DataFrame(0, index=[0], columns=model.feature_names_in_)
+    input_data = pd.DataFrame(0, index=[0], columns=cols)
     
     # Update the features we do have widgets for
     input_data['Year'] = year
