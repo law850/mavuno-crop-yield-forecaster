@@ -18,7 +18,7 @@ try:
     model = bundle['model']
     scaler = bundle['scaler']
     cols = bundle['columns']
-    st.success("✅ Model and scaler loaded successfully!")
+    
 except Exception as e:
     st.error(f"Error loading model: {e}")
 
