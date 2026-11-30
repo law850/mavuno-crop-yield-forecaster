@@ -1,4 +1,4 @@
-# CSC4110 Practical - Crop Yield Prediction (Group G3)
+#Crop Yield Prediction (predictor)
 
 ## Project Overview
 This project builds machine learning models to forecast crop yields (regression) and identify crop types (classification) using the FAO-based Crop Yield Prediction Dataset (1990-2013). The goal is to help agricultural advisory groups, like Mavuno Data Lab, advise farmer groups in Trans Nzoia on what to plant.
