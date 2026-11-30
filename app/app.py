@@ -10,7 +10,7 @@ st.write("**Developed By** - Simiyu Lawrence")
 st.write("Dataset: Crop Yield Prediction Dataset (FAO)")
 
 # Load the model
-model_path = '../models/G03_model.joblib'
+model_path = 'models/G03_model.joblib'
 try:
     model = joblib.load(model_path)
 except:
