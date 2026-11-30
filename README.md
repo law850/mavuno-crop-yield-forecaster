@@ -1,7 +1,7 @@
-# 🌱 Crop Yield Forecaster & Classifier (CSC 4110)
+# 🌱 Crop Yield Forecaster & Classifier (predictor)
 
 ## 📖 Project Overview
-This repository contains the full end-to-end machine learning pipeline built for the **CSC 4110 Practical Assessment (Group G3)**. 
+ 
 
 The project addresses two main questions using the FAO-based Crop Yield Prediction Dataset (covering 101 countries, 10 crops, and the years 1990–2013):
 1. **Regression:** What yield (hg/ha) can a crop be expected to give for a given country, year, rainfall, temperature, and pesticide use?
